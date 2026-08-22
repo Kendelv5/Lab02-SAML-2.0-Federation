@@ -1,4 +1,4 @@
-# Lab 04: SAML 2.0 Identity Federation
+# Lab 02: SAML 2.0 Identity Federation
 
 ## 🎯 Objective
 Configure Okta as an Identity Provider (IdP) to establish a secure single sign-on (SSO) trust relationship using the SAML 2.0 protocol.
